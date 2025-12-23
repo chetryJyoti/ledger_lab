@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.*
+
+# Django stuff
+db.sqlite3
+media/
+staticfiles/
+
+# Django cache
+*.log
+local_settings.py
+
+# IDEs / OS
+.vSCode/
+.idea/
+.DS_Store
+
+# Migrations cache (keep migration files, ignore pycache inside)
+**/migrations/__pycache__/
+
+# Test / coverage
+.coverage
+htmlcov/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+db.sqlite3
